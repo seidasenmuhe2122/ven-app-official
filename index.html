@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b20">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('ven-theme');
+        const theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (_) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    })();
+  </script>
+  <meta name="description" content="VEN APP — stay connected with the updates, announcements and information that matter.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VEN APP | Stay Connected">
+  <meta property="og:description" content="A clearer, more connected way to keep up with what matters.">
+  <meta property="og:image" content="assets/ven-app-logo.png">
+  <title>VEN APP — Stay Connected</title>
+  <link rel="icon" type="image/png" href="assets/ven-app-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VEN APP home">
+      <img src="assets/ven-app-logo.png" alt="VEN APP logo">
+      <span>VEN <b>APP</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
+      <a href="#about" data-en="About" data-am="ስለ እኛ">About</a>
+      <a href="#experience" data-en="Experience" data-am="ተሞክሮ">Experience</a>
+      <a href="#preview" data-en="Preview" data-am="ቅድመ እይታ">Preview</a>
+      <a href="#features" data-en="Features" data-am="ባህሪያት">Features</a>
+      <a href="#highlights" data-en="Highlights" data-am="ዋና ዋና ነገሮች">Highlights</a>
+      <a href="#faq" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" type="button" aria-label="Switch language">አማ</button>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span aria-hidden="true">☾</span></button>
+      <a class="button button-small button-primary header-cta" href="#contact" data-en="Get in touch" data-am="ያግኙን">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-en="WELCOME TO VEN APP" data-am="ወደ VEN APP እንኳን በደህና መጡ">WELCOME TO VEN APP</span></div>
+        <h1 data-en="Stay connected to <em>what matters.</em>" data-am="አስፈላጊውን ነገር <em>ተከታተሉ።</em>">Stay connected to <em>what matters.</em></h1>
+        <p class="hero-lead" data-en="A modern digital experience designed to bring useful updates, announcements and information together in one place." data-am="ጠቃሚ ዝመናዎችን፣ ማስታወቂያዎችን እና መረጃዎችን በአንድ ቦታ ለማቅረብ የተዘጋጀ ዘመናዊ ዲጂታል ተሞክሮ።">A modern digital experience designed to bring useful updates, announcements and information together in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact"><span data-en="Download VEN APP" data-am="VEN APPን ያውርዱ">Download VEN APP</span><span class="arrow">↗</span></a>
+          <a class="text-link" href="#preview"><span data-en="See the experience" data-am="ተሞክሮውን ይመልከቱ">See the experience</span><span>↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><span>V</span><span>E</span><span>N</span></div><p data-en="Built around clarity, access and connection." data-am="በግልጽነት፣ ተደራሽነት እና ግንኙነት ላይ የተመሰረተ።">Built around clarity, access and connection.</p></div>
+      </div>
+      <div class="hero-visual" aria-label="VEN APP brand artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="glow-disc"></div>
+        <div class="logo-frame"><img src="assets/ven-app-logo.png" alt="VEN APP official logo"></div>
+        <div class="float-card float-top"><span class="mini-icon">✦</span><span><b data-en="Real-Time Push Alerts" data-am="ወቅታዊ የድምጽ ማሳወቂያዎች">Real-Time Push Alerts</b><small data-en="Important updates arrive" data-am="አስፈላጊ ዝመናዎች ይደርሳሉ">Important updates arrive</small></span></div>
+        <div class="float-card float-bottom"><span class="status-dot"></span><span><b data-en="Offline Reading" data-am="ከመስመር ውጭ ንባብ">Offline Reading</b><small data-en="Saved updates stay available" data-am="የተቀመጡ ዝመናዎች ይታያሉ">Saved updates stay available</small></span></div>
+        <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span class="line"></span><span data-en="A BETTER WAY TO STAY IN THE LOOP" data-am="መረጃን ለመከታተል የተሻለ መንገድ">A BETTER WAY TO STAY IN THE LOOP</span></div>
+    </section>
+
+    <section class="section feature-carousel-section" id="features">
+      <div class="section-wrap">
+        <div class="carousel-heading">
+          <div><div class="section-kicker">05 — <span data-en="CORE FEATURES" data-am="ዋና ባህሪያት">CORE FEATURES</span></div><h2 data-en="Designed for <em>everyday clarity.</em>" data-am="ለዕለት ተዕለት <em>ግልጽነት የተዘጋጀ።</em>">Designed for <em>everyday clarity.</em></h2></div>
+          <p data-en="A focused set of capabilities built around useful information and respectful technology." data-am="ጠቃሚ መረጃንና ተጠቃሚን ቴክኖሎጂን ያነጣጠሩ የተወሰኑ ባህሪያት።">A focused set of capabilities built around useful information and respectful technology.</p>
+        </div>
+        <div class="feature-carousel" tabindex="0" aria-roledescription="carousel" aria-label="VEN APP core features">
+          <div class="carousel-track" aria-live="polite">
+            <article class="carousel-slide active" aria-hidden="false"><div class="carousel-icon">◉</div><span>01</span><h3 data-en="Real-Time Push Alerts" data-am="ወቅታዊ የድምጽ ማሳወቂያዎች">Real-Time Push Alerts</h3><p data-en="Receive important VEN APP updates directly on your device, so timely information remains easy to notice." data-am="አስፈላጊ የVEN APP ዝመናዎችን በመሳሪያዎ የበቃ መረጃ እንዲሆን ያድርጉ።">Receive important VEN APP updates directly on your device, so timely information remains easy to notice.</p></article>
+            <article class="carousel-slide" aria-hidden="true"><div class="carousel-icon">▣</div><span>02</span><h3 data-en="Offline Saved Reading" data-am="ከመስመር ውጭ ንባብ">Offline Saved Reading</h3><p data-en="Save useful updates and read them without an active connection when supported by the official app." data-am="ጠቃሚ ዝመናዎችን ያስቀምጡና አገልግሎቱ በሚደግፍበት ጊዜ ከመስመር ውጭ ያንብቡ።">Save useful updates and read them without an active connection when supported by the official app.</p></article>
+            <article class="carousel-slide" aria-hidden="true"><div class="carousel-icon">⌁</div><span>03</span><h3 data-en="Curated Topics" data-am="የተመረጡ ርዕሶች">Curated Topics</h3><p data-en="Organize information around announcements, news and saved updates without unnecessary clutter." data-am="መረጃዎችን በማስታወቂያ፣ በዜና እና በተቀመጡ ዝመናዎች ያቀናብሩ።">Organize information around announcements, news and saved updates without unnecessary clutter.</p></article>
+            <article class="carousel-slide" aria-hidden="true"><div class="carousel-icon">文</div><span>04</span><h3 data-en="Bilingual Support" data-am="የሁለት ቋንቋ ድጋፍ">Bilingual Support</h3><p data-en="Move between English and Amharic with the full experience kept consistent across both languages." data-am="የእንግሊዝኛ እና አማርኛ መካከል በማለዋወጥ ተሞክሮውን ወጥ ያድርጉ።">Move between English and Amharic with the full experience kept consistent across both languages.</p></article>
+            <article class="carousel-slide" aria-hidden="true"><div class="carousel-icon">◎</div><span>05</span><h3 data-en="Privacy-First Architecture" data-am="ግላዊነትን የቅድሚያ ያደረገ ንድፍ">Privacy-First Architecture</h3><p data-en="Collect only what is necessary, minimize tracking and keep user choices clear and controllable." data-am="የሚፈለገውን ብቻ ይሰበስቡ፣ ክትትልን ይቀንሱና የተጠቃሚውን ምርጫ ግልጽ ያድርጉ።">Collect only what is necessary, minimize tracking and keep user choices clear and controllable.</p></article>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" role="tablist" aria-label="Choose a feature">
+              <button type="button" class="carousel-dot active" aria-label="Go to feature 1" aria-selected="true" role="tab"></button>
+              <button type="button" class="carousel-dot" aria-label="Go to feature 2" aria-selected="false" role="tab"></button>
+              <button type="button" class="carousel-dot" aria-label="Go to feature 3" aria-selected="false" role="tab"></button>
+              <button type="button" class="carousel-dot" aria-label="Go to feature 4" aria-selected="false" role="tab"></button>
+              <button type="button" class="carousel-dot" aria-label="Go to feature 5" aria-selected="false" role="tab"></button>
+            </div>
+            <div class="carousel-buttons"><button class="carousel-prev" type="button" aria-label="Previous feature">←</button><button class="carousel-next" type="button" aria-label="Next feature">→</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section preview-section" id="preview">
+      <div class="section-wrap">
+        <div class="preview-heading">
+          <div>
+            <div class="section-kicker">02 — <span data-en="APP EXPERIENCE" data-am="የመተግበሪያ ተሞክሮ">APP EXPERIENCE</span></div>
+            <h2 data-en="See VEN APP <em>at a glance.</em>" data-am="VEN APPን <em>በአንድ እይታ ይመልከቱ።</em>">See VEN APP <em>at a glance.</em></h2>
+          </div>
+          <p data-en="Switch device styles and explore how important updates stay clear, searchable and easy to save." data-am="የመሳሪያ አይነቶችን በመቀያየር አስፈላጊ ዝመናዎች እንዴት ግልጽ፣ ሊፈለጉ የሚችሉ እና ሊቀመጡ እንደሚችሉ ይመልከቱ።">Switch device styles and explore how important updates stay clear, searchable and easy to save.</p>
+        </div>
+
+        <div class="preview-toolbar">
+          <div class="device-tabs" role="tablist" aria-label="Device preview">
+            <button id="android-tab" class="device-tab" type="button" role="tab" aria-selected="true" aria-controls="android-preview" tabindex="0"><span aria-hidden="true">▰</span> Android</button>
+            <button id="iphone-tab" class="device-tab" type="button" role="tab" aria-selected="false" aria-controls="iphone-preview" tabindex="-1"><span aria-hidden="true">◫</span> iPhone</button>
+          </div>
+          <div class="category-pills" role="group" aria-label="Filter app preview">
+            <button class="category-pill active" type="button" data-category="all" aria-pressed="true" data-en="All Updates" data-am="ሁሉም ዝመናዎች">All Updates</button>
+            <button class="category-pill" type="button" data-category="announcements" aria-pressed="false" data-en="Announcements" data-am="ማስታወቂያዎች">Announcements</button>
+            <button class="category-pill" type="button" data-category="news" aria-pressed="false" data-en="News" data-am="ዜና">News</button>
+            <button class="category-pill" type="button" data-category="bookmarks" aria-pressed="false" data-en="Bookmarks" data-am="የተቀመጡ">Bookmarks</button>
+          </div>
+        </div>
+
+        <div class="device-stage">
+          <article class="phone-preview android-preview" id="android-preview" role="tabpanel" aria-labelledby="android-tab">
+            <div class="phone-status"><span>9:41</span><span>5G · 100%</span></div>
+            <div class="phone-brand"><img src="assets/ven-app-logo.png" alt=""><div><b>VEN APP</b><small data-en="Your latest updates" data-am="የቅርብ ጊዜ ዝመናዎች">Your latest updates</small></div></div>
+            <div class="phone-feed" aria-live="polite">
+              <article class="feed-card" data-category="announcements"><span class="feed-label" data-en="ANNOUNCEMENT" data-am="ማስታወቂያ">ANNOUNCEMENT</span><h3 data-en="Important VEN APP update" data-am="አስፈላጊ የVEN APP ዝመና">Important VEN APP update</h3><small data-en="Official · 12m ago" data-am="ይፋዊ · ከ12 ደቂቃ በፊት">Official · 12m ago</small></article>
+              <article class="feed-card" data-category="news"><span class="feed-label" data-en="NEWS" data-am="ዜና">NEWS</span><h3 data-en="Community information made easier" data-am="የማህበረሰብ መረጃ ቀላል ሆኗል">Community information made easier</h3><small data-en="Updates · 28m ago" data-am="ዝመናዎች · ከ28 ደቂቃ በፊት">Updates · 28m ago</small></article>
+              <article class="feed-card" data-category="bookmarks"><span class="feed-label" data-en="SAVED" data-am="ተቀምጧል">SAVED</span><h3 data-en="Offline reading is ready" data-am="ከመስመር ውጭ ንባብ ዝግጁ ነው">Offline reading is ready</h3><small data-en="Available offline" data-am="ከመስመር ውጭ ይገኛል">Available offline</small></article>
+            </div>
+            <div class="phone-nav" aria-hidden="true"><span>Feed</span><span>Search</span><span>Saved</span><span>Profile</span></div>
+          </article>
+
+          <article class="phone-preview iphone-preview" id="iphone-preview" role="tabpanel" aria-labelledby="iphone-tab" hidden>
+            <div class="phone-status"><span>9:41</span><span>5G · 100%</span></div>
+            <div class="phone-brand"><img src="assets/ven-app-logo.png" alt=""><div><b>VEN APP</b><small data-en="Good afternoon" data-am="እንደምሳም ተገናኝተህ">Good afternoon</small></div></div>
+            <div class="phone-feed" aria-live="polite">
+              <article class="feed-card" data-category="announcements"><span class="feed-label" data-en="ANNOUNCEMENT" data-am="ማስታወቂያ">ANNOUNCEMENT</span><h3 data-en="Stay connected to what matters" data-am="አስፈላጊውን ነገር ተከታተሉ">Stay connected to what matters</h3><small data-en="VEN APP · Now" data-am="VEN APP · አሁን">VEN APP · Now</small></article>
+              <article class="feed-card" data-category="news"><span class="feed-label" data-en="NEWS" data-am="ዜና">NEWS</span><h3 data-en="Clear updates in English and Amharic" data-am="ግልጽ ዝመናዎች በእንግሊዝኛና በአማርኛ">Clear updates in English and Amharic</h3><small data-en="Language · 18m ago" data-am="ቋንቋ · ከ18 ደቂቃ በፊት">Language · 18m ago</small></article>
+              <article class="feed-card" data-category="bookmarks"><span class="feed-label" data-en="SAVED" data-am="ተቀምጧል">SAVED</span><h3 data-en="Read your saved information anytime" data-am="የተቀመጠውን መረጃ በማንኛውም ጊዜ ያንብቡ">Read your saved information anytime</h3><small data-en="Available offline" data-am="ከመስመር ውጭ ይገኛል">Available offline</small></article>
+            </div>
+            <div class="phone-nav" aria-hidden="true"><span>Feed</span><span>Search</span><span>Saved</span><span>Profile</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="VEN APP values"><div class="ticker-track"><span>CLARITY <i>✦</i> CONNECTION <i>✦</i> ACCESS <i>✦</i> INFORMATION <i>✦</i> CLARITY <i>✦</i> CONNECTION <i>✦</i> ACCESS <i>✦</i> INFORMATION <i>✦</i></span></div></section>
+
+    <section class="section section-light" id="about">
+      <div class="section-wrap about-grid">
+        <div><div class="section-kicker">01 — <span data-en="THE IDEA" data-am="ሀሳቡ">THE IDEA</span></div><h2 data-en="Made to keep you <em>in the know.</em>" data-am="መረጃ እንዲደርስዎ <em>የተዘጋጀ።</em>">Made to keep you <em>in the know.</em></h2></div>
+        <div class="about-copy"><p data-en="VEN APP brings a focused, easy-to-use digital space for keeping up with relevant content and important announcements. We believe useful information should feel simple to find and comfortable to explore." data-am="VEN APP አስፈላጊ ይዘቶችን እና ማስታወቂያዎችን ለመከታተል ቀላልና ተጠቃሚ ምቹ የሆነ ዲጂታል ቦታ ያቀርባል። ጠቃሚ መረጃ በቀላሉ መገኘትና መጠቀም እንዳለበት እናምናለን።">VEN APP brings a focused, easy-to-use digital space for keeping up with relevant content and important announcements. We believe useful information should feel simple to find and comfortable to explore.</p><a href="#highlights" class="under-link"><span data-en="What you can expect" data-am="ምን ይጠብቅዎታል">What you can expect</span> <b>↗</b></a></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="experience">
+      <div class="section-wrap">
+        <div class="section-kicker">02 — <span data-en="THE EXPERIENCE" data-am="ተሞክሮው">THE EXPERIENCE</span></div>
+        <div class="experience-heading"><h2 data-en="Everything feels <em>more connected.</em>" data-am="ሁሉም ነገር <em>የበለጠ ተገናኝቷል።</em>">Everything feels <em>more connected.</em></h2><p data-en="A thoughtful experience with the essentials close at hand." data-am="አስፈላጊ ነገሮችን በቀላሉ የሚያገኙበት በጥንቃቄ የተዘጋጀ ተሞክሮ።">A thoughtful experience with the essentials close at hand.</p></div>
+        <div class="feature-grid" id="highlights">
+          <article class="feature-card feature-large"><div class="feature-icon">◈</div><div class="feature-number">01</div><h3 data-en="Useful content" data-am="ጠቃሚ ይዘቶች">Useful content</h3><p data-en="Explore information and updates presented in a clear, approachable format." data-am="በግልጽና ለመጠቀም ቀላል በሆነ መልኩ የቀረቡ መረጃዎችንና ዝመናዎችን ይመልከቱ።">Explore information and updates presented in a clear, approachable format.</p><span class="card-corner">↗</span></article>
+          <article class="feature-card"><div class="feature-icon">⌁</div><div class="feature-number">02</div><h3 data-en="Announcements" data-am="ማስታወቂያዎች">Announcements</h3><p data-en="Keep important notices and messages within easy reach." data-am="አስፈላጊ ማሳሰቢያዎችንና መልዕክቶችን በቀላሉ ይከታተሉ።">Keep important notices and messages within easy reach.</p><span class="card-corner">↗</span></article>
+          <article class="feature-card"><div class="feature-icon">◎</div><div class="feature-number">03</div><h3 data-en="A simple experience" data-am="ቀላል ተሞክሮ">A simple experience</h3><p data-en="A clean, mobile-friendly presentation that keeps navigation straightforward." data-am="አሰሳን ቀላል የሚያደርግ ንጹህና ለሞባይል የተስማማ አቀራረብ።">A clean, mobile-friendly presentation that keeps navigation straightforward.</p><span class="card-corner">↗</span></article>
+          <article class="feature-card feature-accent"><div class="feature-icon">✳</div><div class="feature-number">04</div><h3 data-en="Feedback matters" data-am="አስተያየትዎ ያስፈልጋል">Feedback matters</h3><p data-en="A space designed with communication and continuous improvement in mind." data-am="ግንኙነትንና ቀጣይ መሻሻልን በማሰብ የተዘጋጀ ቦታ።">A space designed with communication and continuous improvement in mind.</p><span class="card-corner">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase-section">
+      <div class="section-wrap showcase">
+        <div class="showcase-art"><div class="showcase-ring"></div><img src="assets/ven-app-logo.png" alt="VEN APP logo" loading="lazy"><span class="showcase-caption">VEN APP / DIGITAL EXPERIENCE</span></div>
+        <div class="showcase-copy"><div class="section-kicker">03 — <span data-en="OUR APPROACH" data-am="አቀራረባችን">OUR APPROACH</span></div><h2 data-en="Technology should feel <em>human.</em>" data-am="ቴክኖሎጂ ለሰው <em>ተስማሚ መሆን አለበት።</em>">Technology should feel <em>human.</em></h2><p data-en="We want the digital experience to be clear, accessible and useful. VEN APP is being shaped around the things that make everyday information easier to reach." data-am="ዲጂታል ተሞክሮው ግልጽ፣ ተደራሽና ጠቃሚ እንዲሆን እንፈልጋለን። VEN APP የዕለት ተዕለት መረጃን በቀላሉ ለማግኘት በሚረዱ ነገሮች ዙሪያ እየተዘጋጀ ነው።">We want the digital experience to be clear, accessible and useful. VEN APP is being shaped around the things that make everyday information easier to reach.</p><div class="values"><div><b>01</b><span data-en="Clear by design" data-am="በንድፍ ግልጽ">Clear by design</span></div><div><b>02</b><span data-en="Made for mobile" data-am="ለሞባይል የተዘጋጀ">Made for mobile</span></div><div><b>03</b><span data-en="Focused on people" data-am="በሰዎች ላይ ያተኮረ">Focused on people</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section trust-section" id="trust">
+      <div class="section-wrap trust-grid">
+        <div>
+          <div class="section-kicker">05 — <span data-en="ENGINEERING & TRUST" data-am="ምህንድስናና እምነት">ENGINEERING & TRUST</span></div>
+          <h2 data-en="Fast, focused and <em>respectful.</em>" data-am="ፈጣን፣ ያተኮረ እና <em>አክባሪ።</em>">Fast, focused and <em>respectful.</em></h2>
+          <p data-en="VEN APP is being designed around efficient browser delivery, meaningful user choice and clear information." data-am="VEN APP በአቅርቦት በሚፈጥር ስኬት፣ ጠቃሚ የተጠቃሚ ምርጫ እና ግልጽ መረጃ ዙሪያ እየተዘጋጀ ነው።">VEN APP is being designed around efficient browser delivery, meaningful user choice and clear information.</p>
+        </div>
+        <div class="trust-cards">
+          <article><span>01</span><h3 data-en="Browser-Side Performance" data-am="በማሰሻ ውስጥ የአፈጻጸም ፍጥነት">Browser-Side Performance</h3><p data-en="Lightweight static delivery, compressed assets and CSS-first motion keep the experience responsive." data-am="ቀላል የሆነ የድረ ገጽ አቅርቦት፣ የተጨናነቁ ፋይሎችና በCSS የተሰሩ ተንቀሳቃሽ ነገሮች ተሞክሮውን ፈጣን ያደርጋሉ።">Lightweight static delivery, compressed assets and CSS-first motion keep the experience responsive.</p></article>
+          <article><span>02</span><h3 data-en="Minimal Telemetry" data-am="አነስተኛ የሆነ የመረጃ መከታተያ">Minimal Telemetry</h3><p data-en="Only necessary measurements should be retained, with clear purpose and no hidden data selling." data-am="አስፈላጊ መለኪያዎች ብቻ ግልጽ አላማ ያለው መሆን ያለባቸው እና ውሂብ አለመሸጥ ያለባቸው።">Only necessary measurements should be retained, with clear purpose and no hidden data selling.</p></article>
+          <article><span>03</span><h3 data-en="Transparent Privacy" data-am="ግልጽ ግላዊነት">Transparent Privacy</h3><p data-en="Approved privacy choices and service behavior should be explained clearly and remain user-controlled." data-am="የተፈቀዱ የግላዊነት ምርጫዎችና የአገልግሎት ባህሪ ግልጽ መብራራትና ተጠቃሚው መቆጣጠር ያለባቸው።">Approved privacy choices and service behavior should be explained clearly and remain user-controlled.</p></article>
+          <article><span>04</span><h3 data-en="Accessibility Standards" data-am="የተደራሽነት ደረጃዎች">Accessibility Standards</h3><p data-en="Semantic structure, keyboard navigation, visible focus, contrast and reduced-motion support are core requirements." data-am="ትክክለኛ የHTML አወቃቀር፣ የቁልፍ ሰሌዳ አሰሳ፣ ግልጽ ትኩረትና የተቀነሰ እንቅስቃሴ ድጋፍ አስፈላጊ ናቸው።">Semantic structure, keyboard navigation, visible focus, contrast and reduced-motion support are core requirements.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-wrap faq-grid">
+        <div><div class="section-kicker">04 — <span data-en="GOOD TO KNOW" data-am="ማወቅ የሚጠቅም">GOOD TO KNOW</span></div><h2 data-en="A few things, <em>answered.</em>" data-am="ጥቂት ጥያቄዎች፣ <em>መልሶቻቸው።</em>">A few things, <em>answered.</em></h2><p data-en="More details will be added as the official app experience and support information are published." data-am="ይፋዊው የመተግበሪያ ተሞክሮና የድጋፍ መረጃ ሲታተም ተጨማሪ ዝርዝሮች ይጨመራሉ።">More details will be added as the official app experience and support information are published.</p></div>
+        <div class="faq-list">
+          <details open><summary data-en="What is VEN APP?" data-am="VEN APP ምንድን ነው?">What is VEN APP?</summary><p data-en="VEN APP is a digital application experience for accessing relevant content, updates and announcements." data-am="VEN APP ተዛማጅ ይዘቶችን፣ ዝመናዎችንና ማስታወቂያዎችን ለማግኘት የተዘጋጀ ዲጂታል መተግበሪያ ነው።">VEN APP is a digital application experience for accessing relevant content, updates and announcements.</p></details>
+          <details><summary data-en="Where can I download the app?" data-am="መተግበሪያውን ከየት ማውረድ እችላለሁ?">Where can I download the app?</summary><p data-en="Official download links will be added here when they are publicly available. Please use only official VEN APP distribution links." data-am="ይፋዊ የማውረጃ ሊንኮች በህዝብ ዘንድ ሲገኙ እዚህ ይጨመራሉ። እባክዎ ይፋዊ የVEN APP ማሰራጫ ሊንኮችን ብቻ ይጠቀሙ።">Official download links will be added here when they are publicly available. Please use only official VEN APP distribution links.</p></details>
+          <details><summary data-en="How can I contact the VEN APP team?" data-am="የVEN APP ቡድንን እንዴት ማግኘት እችላለሁ?">How can I contact the VEN APP team?</summary><p data-en="Official support contact details will be published here once confirmed." data-am="ይፋዊ የድጋፍ መገኛ መረጃ ሲረጋገጥ እዚህ ይታተማል።">Official support contact details will be published here once confirmed.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><div class="section-kicker">VEN APP — OFFICIAL</div><h2 data-en="Your next connection <em>starts here.</em>" data-am="ቀጣዩ ግንኙነትዎ <em>ከዚህ ይጀምራል።</em>">Your next connection <em>starts here.</em></h2></div>
+        <a class="button button-light" href="#home"><span data-en="Back to top" data-am="ወደ ላይ ተመለስ">Back to top</span> ↑</a>
+      </div>
+    </section>
+
+    <section class="section official-section" aria-labelledby="official-heading">
+      <div class="section-wrap official-grid">
+        <div class="official-heading">
+          <div class="section-kicker">06 — <span data-en="OFFICIAL INFORMATION" data-am="ይፋዊ መረጃ">OFFICIAL INFORMATION</span></div>
+          <h2 id="official-heading" data-en="Verified details, <em>kept clear.</em>" data-am="የተረጋገጠ መረጃ፣ <em>ግልጽ የተቀመጠ።</em>">Verified details, <em>kept clear.</em></h2>
+          <p data-en="Only confirmed VEN APP distribution and support details should be published. Add final values after owner verification." data-am="የተረጋገጡ የVEN APP ስርጭትና የድጋፍ መረጃዎች ብቻ መታተም አለባቸው። የማጠናቀቂያ እሴቶችን በባለቤቱ ማረጋገጫ በኋላ ያስገቡ።">Only confirmed VEN APP distribution and support details should be published. Add final values after owner verification.</p>
+          <a class="button button-primary" href="#contact" data-en="Download VEN APP" data-am="VEN APPን አውርድ">Download VEN APP</a>
+        </div>
+        <div class="official-details">
+          <article><span data-en="Publisher" data-am="አሳታሚ">Publisher</span><b>VEN APP</b></article>
+          <article><span data-en="Support Email" data-am="የድጋፍ ኢሜይል">Support Email</span><b data-en="Pending verification" data-am="ማረጋገጫ በመጠበቅ ላይ">Pending verification</b></article>
+          <article><span data-en="Support Phone" data-am="የድጋፍ ስልክ">Support Phone</span><b data-en="Pending verification" data-am="ማረጋገጫ በመጠበቅ ላይ">Pending verification</b></article>
+          <article><span data-en="Official Website" data-am="ይፋዊ ድረ ገጽ">Official Website</span><div class="copy-row"><a id="official-url" href="/" data-en="Current VEN APP website" data-am="የአሁኑ VEN APP ድረ ገጽ">Current VEN APP website</a><button class="copy-button" type="button" data-copy="location" aria-label="Copy official website"><span data-en="Copy" data-am="ቅዳ">Copy</span></button></div></article>
+          <article><span data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</span><b data-en="Pending approved URL" data-am="የተፈቀደ አድራሻ በመጠበቅ ላይ">Pending approved URL</b></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-top">
+      <a class="brand footer-brand" href="#home" aria-label="VEN APP home"><img src="assets/ven-app-logo.png" alt=""><span>VEN <b>APP</b></span></a>
+      <p data-en="A clearer, more connected digital experience." data-am="ግልጽና የበለጠ ተገናኝቶ የሚሰራ ዲጂታል ተሞክሮ።">A clearer, more connected digital experience.</p>
+      <div class="footer-nav">
+        <a href="#about" data-en="About" data-am="ስለ እኛ">About</a>
+        <a href="#preview" data-en="Preview" data-am="ቅድመ እይታ">Preview</a>
+        <a href="#features" data-en="Features" data-am="ባህሪያት">Features</a>
+        <a href="#trust" data-en="Privacy" data-am="ግላዊነት">Privacy</a>
+        <a href="#faq" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a>
+      </div>
+    </div>
+    <div class="section-wrap footer-status">
+      <span class="service-status"><i></i><span data-en="Website available" data-am="ድረ ገጹ ተገኝቷል">Website available</span></span>
+      <span data-en="Terms of Service" data-am="የአገልግሎት ውል"><a href="#faq">Terms of Service</a></span>
+    </div>
+    <div class="section-wrap footer-bottom"><span>© <span id="year"></span> VEN APP. <span data-en="All rights reserved." data-am="መብቱ በሕግ የተጠበቀ ነው።">All rights reserved.</span></span><button class="footer-back" type="button" aria-label="Back to top" data-back-to-top>↑ <span data-en="Back to top" data-am="ወደ ላይ ተመለስ">Back to top</span></button></div>
+  </footer>
+  <script src="script.js?v=3"></script>
+</body>
+</html>
